@@ -1,0 +1,10 @@
+{
+  "gui.talents": "Talents",
+  "talents.unlock": "Unlock talent",
+  "key.talents": "Show Talents UI",
+  "category.talents": "Talents",
+  "item.combatmod.talent_crystal": "Talent Crystal",
+  "commands.unlocktalent.success.unlocked": "Unlocked %s talent for %s player",
+  "commands.unlocktalent.fail.unlockedprerequisite": "Failed to unlock %s talent for %s player, please unlock %s first",
+  "commands.unlocktalent.fail.unlocked": "Failed to unlock %s talent for %s player"
+}
